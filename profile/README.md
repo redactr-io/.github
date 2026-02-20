@@ -13,7 +13,7 @@ The open-source PDF processing engine that powers Redactr. Built on PyMuPDF. Han
 
 ## The hosted API
 
-If you'd rather not run your own infrastructure, [redactr.io](https://redactr.io) offers a hosted API with LLM-powered PII detection, bring-your-own-storage support, and straightforward per-page pricing.
+If you'd rather not run your own infrastructure, [redactr.io](https://redactr.io) offers a hosted API with LLM-powered sensitive data detection, bring-your-own-storage support, and straightforward per-page pricing.
 
 - Documents are processed in memory and never stored
 - AI-powered detection for names, addresses, ID numbers, financial data, and more

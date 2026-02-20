@@ -42,7 +42,7 @@
 
   <!-- Tagline -->
   <text x="792" y="232" text-anchor="middle" fill="#8bb5c2" font-family="Inter, -apple-system, system-ui, sans-serif" font-size="28" font-weight="400" letter-spacing="0.2">
-    API-first PDF redaction with AI-powered PII detection.
+    API-first PDF redaction with AI-powered sensitive data detection.
   </text>
 
   <!-- Sub-tagline -->
